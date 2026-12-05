@@ -1,0 +1,20 @@
+{
+  "name": "oslo_policy",
+  "package": "oslo.policy",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_policy — مكتبة oslo_policy للغة APL للغة APL",
+  "description": "مكتبة oslo_policy للغة APL. كلمات عربية للغة APL تلف حزمة oslo_policy.",
+  "entry": "oslo_policy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.policy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_policy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_policy"
+}
